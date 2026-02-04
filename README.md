@@ -67,12 +67,13 @@ Voor andere hebben we gezamenlijke accounts, deze zijn in bitwarden te vinden.
 
 * Slack
 * Github
-* Drive (van microsoft 365)
+* OneDrive (van microsoft 365)
   * Regel deze zo in dat je vanuit MacOS een virtual drive hebt die je vanuit Finder kan benaderen
   * Vraag William om alle toegang die je nodig hebt
+  * In het online Shared overzicht, rechts-klik op de gedeelde folders en selecteer 'Add shortcut to My files' om ze benaderbaar te krijgen in de virtual drive
 * Bitwarden
   * Installeer de browser plugin en controleer of je toegang hebt
-  * Als je oor IT-Bureau account aanmaakt voeg deze toe aan de Bitwarden vault
+  * Als je voor IT-Bureau een account aanmaakt voeg deze toe aan de Bitwarden vault
 * ChatGPT business omgeving
 * V0
 
